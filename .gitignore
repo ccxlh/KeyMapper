@@ -1,0 +1,29 @@
+# 按键映射（KeyMapper）—— Windows 托盘按键映射工具
+# 保留源码与资源，排除编译产物
+
+# MSVC 编译产物
+*.exe
+*.obj
+*.res
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.dll
+
+# 构建输出目录
+build/
+dist/
+dist_v5/*.exe
+
+# 项目工具数据
+.workbuddy/
+
+# IDE
+.vs/
+*.user
+*.suo
+
+# 操作系统
+Thumbs.db
+.DS_Store
